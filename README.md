@@ -46,21 +46,20 @@ Kiểm tra Docker :
 
 <img width="945" height="532" alt="image" src="https://github.com/user-attachments/assets/d55a943c-4f80-4eca-80f2-c2a899978cbb" />
 
-<img width="945" height="532" alt="image" src="https://github.com/user-attachments/assets/853f6c79-3cd7-4614-8829-e5708c023749" />
 
 Tạo thư mục dự án: BTL_Web_DoNgocHai
 
-<img width="945" height="532" alt="image" src="https://github.com/user-attachments/assets/0d3bf2ba-eb8c-450a-ac98-03f7d22680df" />
+<img width="945" height="532" alt="image" src="https://github.com/user-attachments/assets/ecfb01f3-71c3-41f4-acdc-f9a6e52b7fca" />
 
 Sau khi tạo thư mục dự án xong ta tạo các thư mục khác :
 
-<img width="945" height="532" alt="image" src="https://github.com/user-attachments/assets/ebb21e81-f872-4fbe-80f2-5aad550c19b1" />
+<img width="945" height="532" alt="image" src="https://github.com/user-attachments/assets/ed435e37-73fc-41b0-a27a-953f1a57031a" />
 
 *Tạo website thứ nhất
 
 Website thứ nhất 
 
-<img width="945" height="532" alt="image" src="https://github.com/user-attachments/assets/25094d6f-6f8b-4ada-a642-d53ec891ac6a" />
+<img width="945" height="532" alt="image" src="https://github.com/user-attachments/assets/e4e9bf0e-2c60-45d2-9558-85c24c9afe5a" />
 
 Code:
 
@@ -68,53 +67,94 @@ Code:
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-    <title>Giới thiệu sinh viên - Đỗ Ngọc Hải</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website 1 - Đỗ Ngọc Hải</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #102a43, #247ba0);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .container {
+            background: white;
+            color: #263238;
+            width: 90%;
+            max-width: 650px;
+            padding: 40px;
+            border-radius: 18px;
+            text-align: center;
+            box-shadow: 0 10px 30px #0004;
+        }
+
+        h1 {
+            color: #176b87;
+        }
+
+        .info {
+            text-align: left;
+            background: #edf6f9;
+            padding: 20px;
+            border-radius: 10px;
+            line-height: 2;
+        }
+
+        .domain {
+            color: #176b87;
+            font-weight: bold;
+        }
+
+        footer {
+            margin-top: 25px;
+            color: #607d8b;
+        }
+    </style>
 </head>
 <body>
-    <header>
-        <h1>TRANG GIỚI THIỆU SINH VIÊN</h1>
-        <p>Hệ thống Multi-domain Hosting</p>
-    </header>
 
-    <main>
-        <section class="card">
-            <h2>Thông tin cá nhân</h2>
+<div class="container">
 
-            <p><strong>Họ và tên:</strong> Đỗ Ngọc Hải</p>
-            <p><strong>MSSV:</strong> K235480106019</p>
-            <p><strong>Lớp:</strong> K59KTP.K01</p>
-            <p><strong>Học phần:</strong> Lập trình web</p>
-        </section>
+    <h1>WEBSITE GIỚI THIỆU CÁ NHÂN</h1>
 
-        <section class="card">
-            <h2>Giới thiệu</h2>
-            <p>
-                Đây là website giới thiệu sinh viên được triển khai
-                bằng Nginx trên nền tảng Docker và WSL.
-            </p>
-            <p>
-                Website sử dụng tên miền:
-                web1.ngochaido.id.vn
-            </p>
-        </section>
+    <p>Chào mừng bạn đến với website thứ nhất!</p>
 
-        <a href="https://web2.ngochaido.id.vn">
-            Chuyển sang website thứ hai
-        </a>
-    </main>
+    <div class="info">
+        <p><strong>Họ và tên:</strong> Đỗ Ngọc Hải</p>
+
+        <p><strong>Mã sinh viên:</strong> K235480106019</p>
+
+        <p><strong>Lớp:</strong> K59KTP.K01</p>
+
+        <p><strong>Học phần:</strong> Lập trình web</p>
+
+        <p><strong>Website:</strong>
+        <span class="domain">www.ngochaido.id.vn</span></p>
+    </div>
 
     <footer>
-        <p>Bài tập 1 - Lập trình web</p>
+        Bài tập 1 - Multi-domain Hosting
+        <br>
+        Docker - Nginx - Cloudflare Tunnel
     </footer>
+
+</div>
+
 </body>
 </html>
 
 Website thứ hai
 
-<img width="945" height="532" alt="image" src="https://github.com/user-attachments/assets/0f90d875-83ab-4db3-9593-c4809166bf41" />
+<img width="945" height="532" alt="image" src="https://github.com/user-attachments/assets/cb62076d-b7cc-4c53-881d-e29b69ad8900" />
+
 
 Code:
 
@@ -122,45 +162,98 @@ Code:
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-    <title>Học phần Lập trình web</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website 2 - Đỗ Ngọc Hải</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            color: #1e293b;
+        }
+
+        header {
+            background: #7c3aed;
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .content {
+            max-width: 700px;
+            margin: 40px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px #0002;
+        }
+
+        .item {
+            padding: 15px;
+            margin: 12px 0;
+            background: #f3e8ff;
+            border-radius: 8px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #64748b;
+        }
+    </style>
 </head>
+
 <body>
-    <header>
-        <h1>HỌC PHẦN LẬP TRÌNH WEB</h1>
-        <p>Website thứ hai trên hệ thống Multi-domain Hosting</p>
-    </header>
 
-    <main>
-        <section class="card">
-            <h2>Thông tin sinh viên thực hiện</h2>
+<header>
+    <h1>WEBSITE THỨ HAI</h1>
+    <p>Hệ thống Multi-domain Hosting</p>
+</header>
 
-            <p><strong>Họ và tên:</strong> Đỗ Ngọc Hải</p>
-            <p><strong>MSSV:</strong> K235480106019</p>
-            <p><strong>Lớp:</strong> K59KTP.K01</p>
-            <p><strong>Học phần:</strong> Lập trình web</p>
-        </section>
+<div class="content">
 
-        <section class="card">
-            <h2>Nội dung thực hành</h2>
-            <ul>
-                <li>Xây dựng hạ tầng máy chủ Linux trên WSL.</li>
-                <li>Triển khai các dịch vụ bằng Docker Compose.</li>
-                <li>Cấu hình Nginx Reverse Proxy và Virtual Host.</li>
-                <li>Triển khai website qua Cloudflare Tunnel.</li>
-            </ul>
-        </section>
+    <h2>Thông tin sinh viên</h2>
 
-        <a href="https://web1.ngochaido.id.vn">
-            Quay lại website giới thiệu sinh viên
-        </a>
-    </main>
+    <div class="item">
+        <strong>Họ và tên:</strong> Đỗ Ngọc Hải
+    </div>
 
-    <footer>
-        <p>Đỗ Ngọc Hải - K59KTP.K01</p>
-    </footer>
+    <div class="item">
+        <strong>Mã sinh viên:</strong> K235480106019
+    </div>
+
+    <div class="item">
+        <strong>Lớp:</strong> K59KTP.K01
+    </div>
+
+    <div class="item">
+        <strong>Học phần:</strong> Lập trình web
+    </div>
+
+    <div class="item">
+        <strong>Tên miền:</strong> vang.ngochaido.id.vn
+    </div>
+
+    <h3>Thông tin bài tập</h3>
+
+    <p>
+        Website được triển khai bằng Docker Compose,
+        Nginx Virtual Host và Cloudflare Tunnel.
+    </p>
+
+</div>
+
+<footer>
+    © 2026 - Đỗ Ngọc Hải
+    <br>
+    Bài tập 1 - Lập trình web
+</footer>
+
 </body>
 </html>
 
@@ -170,7 +263,7 @@ Nginx sẽ tiếp nhận yêu cầu HTTP từ Cloudflare Tunnel và tự động
 
 Tạo tệp nginx.conf
 
-<img width="945" height="532" alt="image" src="https://github.com/user-attachments/assets/a4dc8f48-8163-4070-88bf-3cdca8332204" />
+<img width="945" height="532" alt="image" src="https://github.com/user-attachments/assets/4ab42878-cb3f-47d6-b278-5905ff99fd8b" />
 
 Giải thích
 
@@ -188,13 +281,14 @@ Nginx không cần tạo hai container riêng. Một container Nginx có thể p
 
 Code:
 
-# Website 1
-
+# WEBSITE 1
 server {
     listen 80;
-    server_name web1.ngochaido.id.vn;
 
-    root /usr/share/nginx/html/web1;
+    server_name www.ngochaido.id.vn;
+
+    root /usr/share/nginx/html/website1;
+
     index index.html;
 
     location / {
@@ -202,25 +296,36 @@ server {
     }
 }
 
-# Website 2
 
+# WEBSITE 2
 server {
     listen 80;
-    server_name web2.ngochaido.id.vn;
 
-    root /usr/share/nginx/html/web2;
+    server_name vang.ngochaido.id.vn;
+
+    root /usr/share/nginx/html/website2;
+
     index index.html;
 
     location / {
         try_files $uri $uri/ =404;
     }
 }
+
+
+# TEN MIEN KHONG HOP LE
+server {
+    listen 80 default_server;
+
+    server_name _;
+
+    return 404;
 
 * Tạo một file để Docker khởi chạy đồng thời cả 5 dịch vụ.
   
 Thư mục gốc: docker-compose.yml
 
-<img width="945" height="532" alt="image" src="https://github.com/user-attachments/assets/843447ac-82d2-43ce-aa79-4a57d6199810" />
+<img width="945" height="532" alt="image" src="https://github.com/user-attachments/assets/4c6e8bc1-5d68-4106-8e7a-683db58d41ab" />
 
 giải thích
 
@@ -236,95 +341,119 @@ cloudflared:	Kết nối máy chủ đến Cloudflare Tunnel
 
 Code:
 
+name: btl_web_dongochai
+
 services:
+
+  # 1. NGINX WEB SERVER
   nginx:
     image: nginx:alpine
-    container_name: web_nginx
+    container_name: haido_nginx
     restart: unless-stopped
-    ports:
-      - "127.0.0.1:8082:80"
-    volumes:
-      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
-      - ./nginx/conf.d:/etc/nginx/conf.d:ro
-      - ./nginx/html:/usr/share/nginx/html:ro
-    networks:
-      - webnet
 
+    ports:
+      - "127.0.0.1:8081:80"
+
+    volumes:
+      - ./nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./website1:/usr/share/nginx/html/website1:ro
+      - ./website2:/usr/share/nginx/html/website2:ro
+
+    networks:
+      - haido_network
+
+
+  # 2. NODE RED
   nodered:
     image: nodered/node-red:latest
-    container_name: web_nodered
+    container_name: haido_nodered
     restart: unless-stopped
+
     ports:
-      - "127.0.0.1:${NODERED_PORT}:1880"
+      - "127.0.0.1:1880:1880"
+
     volumes:
       - ./nodered/data:/data
-    networks:
-      - webnet
 
+    networks:
+      - haido_network
+
+
+  # 3. MARIADB
   mariadb:
     image: mariadb:11
-    container_name: web_mariadb
+    container_name: haido_mariadb
     restart: unless-stopped
+
     environment:
-      MARIADB_ROOT_PASSWORD: ${MARIADB_ROOT_PASSWORD}
-      MARIADB_DATABASE: ${MARIADB_DATABASE}
-      MARIADB_USER: ${MARIADB_USER}
-      MARIADB_PASSWORD: ${MARIADB_PASSWORD}
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD}
+      MARIADB_DATABASE: web_database
+      MARIADB_USER: haido
+      MARIADB_PASSWORD: ${DB_PASSWORD}
+
     volumes:
       - ./mariadb/data:/var/lib/mysql
-    networks:
-      - webnet
 
+    networks:
+      - haido_network
+
+
+  # 4. PHPMYADMIN
   phpmyadmin:
     image: phpmyadmin:latest
-    container_name: web_phpmyadmin
+    container_name: haido_phpmyadmin
     restart: unless-stopped
-    depends_on:
-      - mariadb
+
     ports:
-      - "127.0.0.1:${PMA_PORT}:80"
+      - "127.0.0.1:8080:80"
+
     environment:
       PMA_HOST: mariadb
       PMA_PORT: 3306
-      UPLOAD_LIMIT: 64M
-    networks:
-      - webnet
 
+    depends_on:
+      - mariadb
+
+    networks:
+      - haido_network
+
+
+  # 5. CLOUDFLARED
   cloudflared:
     image: cloudflare/cloudflared:latest
-    container_name: web_cloudflared
+    container_name: haido_cloudflared
     restart: unless-stopped
-    command: tunnel --no-autoupdate run
-    environment:
-      TUNNEL_TOKEN: ${CLOUDFLARE_TUNNEL_TOKEN}
+
+    command:
+      - tunnel
+      - --no-autoupdate
+      - run
+      - --token
+      - ${TUNNEL_TOKEN}
+
     depends_on:
       - nginx
-    networks:
-      - webnet
 
+    networks:
+      - haido_network
+
+
+# DOCKER NETWORK
 networks:
-  webnet:
+  haido_network:
     driver: bridge
-    
+
 * Tạo file cấu hình biến môi trường
 * 
 Tạo file .env
 
-MARIADB_ROOT_PASSWORD=Ngochai123
+DB_ROOT_PASSWORD=Haido@
 
-MARIADB_DATABASE=webdb
+DB_PASSWORD=Haido@
 
-MARIADB_USER=webuser
+TUNNEL_TOKEN= 
 
-MARIADB_PASSWORD=ngochai123
-
-PMA_PORT=8080
-
-NODERED_PORT=1880
-
-CLOUDFLARE_TUNNEL_TOKEN=
-
-<img width="945" height="532" alt="image" src="https://github.com/user-attachments/assets/bfbda300-ea59-4a22-9061-ae99f57f61ed" />
+<img width="945" height="532" alt="image" src="https://github.com/user-attachments/assets/8a615604-c99e-40df-af4f-75f2dc5273b4" />
 
 Ở thời điểm này, vẫn chưa có Tunnel Token nên để trống.
 
@@ -338,9 +467,9 @@ Sau khi tạo Tunnel ở bước tiếp theo, sẽ điền token vào đây.
 
 + Lấy Tunnel Token
   
-<img width="945" height="532" alt="image" src="https://github.com/user-attachments/assets/2979c75d-7550-4af1-aa1d-7e6e167dcd7a" />
+<img width="945" height="532" alt="image" src="https://github.com/user-attachments/assets/094fb11d-6703-4a48-a3ad-eb3a9d971a2e" />
 
-<img width="945" height="532" alt="image" src="https://github.com/user-attachments/assets/97f3e21b-f6e1-45dc-936c-80f9e67211a9" />
+<img width="945" height="532" alt="image" src="https://github.com/user-attachments/assets/5234b216-4f97-47f0-b39f-0733eb10f5cc" />
 
 * Tạo hai Public Hostname
   
@@ -350,34 +479,34 @@ Trong Tunnel vừa tạo:
   
 + Tạo tuyến thứ nhất:
 
-<img width="945" height="532" alt="image" src="https://github.com/user-attachments/assets/0b5838c9-4bc3-447d-93c4-1e7d3e6e36a6" />
+<img width="945" height="532" alt="image" src="https://github.com/user-attachments/assets/8e88583d-7a64-4664-8a2a-c26b08b3c132" />
 
 + Tạo tuyến thứ hai:
 
-<img width="945" height="532" alt="image" src="https://github.com/user-attachments/assets/8f6d847f-d23b-45d7-b9f2-f17fa720d27c" />
+<img width="945" height="532" alt="image" src="https://github.com/user-attachments/assets/38762b21-8f7d-4ced-80ea-e6696a6f31b3" />
 
 Sau khi tạo xong:
 
-<img width="945" height="532" alt="image" src="https://github.com/user-attachments/assets/8811610f-920d-47c8-8780-1389fd334c45" />
+<img width="945" height="532" alt="image" src="https://github.com/user-attachments/assets/1d302d4f-4b1d-4b0c-a880-938faca32b29" />
 
 Kiểm tra Node-RED và phpMyAdmin
 
 + Node-RED
   
-http://localhost:1880
+http://localhost:1882
 
-<img width="945" height="532" alt="image" src="https://github.com/user-attachments/assets/f43e20e6-42a1-431c-9f74-43ef9b2de5c9" />
+<img width="945" height="532" alt="image" src="https://github.com/user-attachments/assets/fd0d581a-1aea-4915-bc8c-caafb504413e" />
 
 * Chạy web
   
 Website 1:
 
-<img width="945" height="532" alt="image" src="https://github.com/user-attachments/assets/0c647dd9-7a1c-4850-a0fc-8edfad3ae79d" />
+<img width="605" height="340" alt="image" src="https://github.com/user-attachments/assets/27996197-be1c-4794-9d3e-dfc73841f080" />
 
-Đường link: https://thuvien1.ngochaido.id.vn/
+Đường link: https://www.ngochaido.id.vn/
 
 Website 2:
 
-<img width="945" height="532" alt="image" src="https://github.com/user-attachments/assets/7210c86e-8e1d-41b2-804c-8a11c5342a1d" />
+<img width="945" height="532" alt="image" src="https://github.com/user-attachments/assets/c691134f-d6ff-4b82-b130-f00d98c0a001" />
 
-Đường link: https://thuvien2.ngochaido.id.vn/
+Đường link: https://vang.ngochaido.id.vn/
