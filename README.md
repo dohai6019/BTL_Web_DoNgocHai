@@ -1,6 +1,6 @@
-## Họ và tên: Trần Thị Thùy
+## Họ và tên: Đỗ Ngọc Hải
 ## Lớp: K59KTP.K01
-## MSSV: K235480106070
+## MSSV: K235480106019
 
 # BÀI TẬP LỚN LẬP TRÌNH WEB
 
