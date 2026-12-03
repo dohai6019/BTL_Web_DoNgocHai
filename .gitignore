@@ -1,0 +1,27 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Database data
+mariadb/data/
+
+# Node-RED runtime data
+nodered/data/
+
+# Cloudflare credentials
+cloudflared/*.json
+cloudflared/*.pem
+
+# Logs
+*.log
+logs/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.swp
